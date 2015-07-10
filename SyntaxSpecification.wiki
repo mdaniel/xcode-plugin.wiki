@@ -24,7 +24,7 @@ Defines syntax types. Files have the ending .xcsynspec
 = Example =
 
 From the D for XCode plugin
-{{{
+```
 (
     {
         Identifier = "xcode.syntax.d.module";
@@ -49,4 +49,4 @@ From the D for XCode plugin
 		IncludeInPrefs = NO;
 	},
 )
-}}}
+```
